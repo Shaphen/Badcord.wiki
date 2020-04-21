@@ -8,6 +8,7 @@
 | `session token`   | string        | not null, indexed, unique |
 | `created at`      | datetime      | not null                  |
 | `updated at`      | datetime      | not null                  |
+
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
@@ -17,34 +18,55 @@ __________________________________________________________________
 | column name       | data type     | details                   |
 | ----------------- |:-------------:| --------------------------|
 | `id`              | integer       | not null, primary key     |
-| `username`        | string        | not null, indexed, unique |
-| `email`           | string        | not null, indexed, unique |
-| `password digest` | string        | not null                  |
-| `session token`   | string        | not null, indexed, unique |
+| `name`            | string        | not null, indexed         |
+| `owner_id`        | integer       | not null, indexed         |
 | `created at`      | datetime      | not null                  |
 | `updated at`      | datetime      | not null                  |
+
+* `owner_id` references `users`
+* index on `owner_id`
 __________________________________________________________________
 
 `channels`
 | column name       | data type     | details                   |
 | ----------------- |:-------------:| --------------------------|
 | `id`              | integer       | not null, primary key     |
-| `username`        | string        | not null, indexed, unique |
-| `email`           | string        | not null, indexed, unique |
-| `password digest` | string        | not null                  |
-| `session token`   | string        | not null, indexed, unique |
+| `name`            | string        | not null,                 |
+| `server_id`       | integer       | not null, indexed         |
 | `created at`      | datetime      | not null                  |
 | `updated at`      | datetime      | not null                  |
+
+* `owner_id` references `servers`
+* index on `server_id`
 __________________________________________________________________
 
-`messages`
+`channel_messages`
 | column name       | data type     | details                   |
 | ----------------- |:-------------:| --------------------------|
 | `id`              | integer       | not null, primary key     |
-| `username`        | string        | not null, indexed, unique |
-| `email`           | string        | not null, indexed, unique |
-| `password digest` | string        | not null                  |
-| `session token`   | string        | not null, indexed, unique |
+| `body`            | text          | not null                  |
+| `author_id`       | integer       | not null, indexed         |
+| `channel_id`      | integer       | not null, indexed         |
 | `created at`      | datetime      | not null                  |
 | `updated at`      | datetime      | not null                  |
+
+* `author_id` references `users`
+* `channel_id` references `channels`
+* index on `author_id`
+* index on `channel_id`
 __________________________________________________________________
+
+`private_messages`
+| column name       | data type     | details                   |
+| ----------------- |:-------------:| --------------------------|
+| `id`              | integer       | not null, primary key     |
+| `body`            | text          | not null                  |
+| `sender_id`       | integer       | not null, indexed         |
+| `receiver_id`     | integer       | not null, indexed         |
+| `created at`      | datetime      | not null                  |
+| `updated at`      | datetime      | not null                  |
+
+* `sender_id` references `users`
+* `receiver_id` references `users`
+* index on `sender_id`
+* index on `receiver_id`
