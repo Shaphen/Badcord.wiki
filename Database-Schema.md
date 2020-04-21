@@ -4,6 +4,7 @@
 | `id`              | integer       | not null, primary key     |
 | `username`        | string        | not null, indexed, unique |
 | `email`           | string        | not null, indexed, unique |
+| `img_url`         | string        | allow null                |
 | `password digest` | string        | not null                  |
 | `session token`   | string        | not null, indexed, unique |
 | `created at`      | datetime      | not null                  |
