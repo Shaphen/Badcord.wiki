@@ -64,13 +64,10 @@ __________________________________________________________________
 | `body`            | text          | not null                       |
 | `sender_id`       | integer       | not null, indexed, foreign key |
 | `receiver_id`     | integer       | not null, indexed, foreign key |
-| `server_id`       | integer       | not null, indexed, foreign key |
 | `created at`      | datetime      | not null                       |
 | `updated at`      | datetime      | not null                       |
 
 * `sender_id` references `users`
 * `receiver_id` references `users`
-* `server_id` references `servers`
 * index on `sender_id`
 * index on `receiver_id`
-* index on `server_id`
