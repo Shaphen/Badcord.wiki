@@ -53,7 +53,7 @@
         server_id: 3
       }
     }.
-    channel_messages: {
+    channelMessages: {
       1: {
         id: 1,
         body: "Yo where do I find the tsudere? They left their dignity back there should I hold it for them?",
@@ -67,7 +67,7 @@
         channel_id: 2
       },
     },
-    private_messages: {
+    privateMessages: {
       1: {
         id: 1,
         body: "Hey we gotta talk about the whole obama thing this is getting out of hand",
