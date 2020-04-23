@@ -1,1 +1,41 @@
-_-content-_
+#### Components are organized as follows:
+* `Root`
+  * `App`
+    * `NavBar`
+    * (main component)
+#### The following routes, defined in `App`, will render components from NavBar
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/servers`
+  * `ServerIndex`
+* `/servers/:id`
+  * `ServerComponent`
+  * `ServerChannelComponent`
+    * `/servers/:id/channels`
+      * `ServerChannelIndex`
+    * `/servers/:id/channels/:id`
+      * `ServerChannelItem`
+        * `/servers/:id/channels/:id/messages`
+          * `ChannelChat`
+* `/private_messages`
+  * `PrivateMessageIndex`
+* `/private_messages/:id`
+  * `PrivateMessageShow`
+* `/private_messages/new`
+  * `MessageForm`
+* `/private_messages/:id/edit`
+  * `MessageForm`
+* `/servers/new`
+  * `ServerForm`
+* `/servers/:id/edit`
+  * `ServerForm`
+* `/servers/:id/channels/new`
+  * `ChannelForm`
+* `/servers/channels/messages/new`
+  * `ChannelMessageForm`
+* `/servers/channels/messages/:id/edit`
+  * `ChannelMessageForm`
