@@ -15,6 +15,6 @@ Badcord is a Discord clone that enables real-time messaging between users in a q
 ### 5. Live Chat (WebSockets) (05/06/2020, 3 days)
 * _content_
 * _content_
-### 6. Direct Messaging (05/08/2020, 2 day)
+### 6. Direct Messaging (05/08/2020, 2 days)
 * _content_
 ### 7. Production README (05/08/2020, 0.5 days)
