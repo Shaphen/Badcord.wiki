@@ -6,7 +6,7 @@
 ______________________________________________________________________________
 * [Sample State](https://github.com/Shaphen/Badcord/wiki/Sample-State)
 ______________________________________________________________________________
-* [MVP](https://github.com/Shaphen/Badcord/wiki/MVP)
+* [MVP](https://github.com/Shaphen/Badcord/wiki/MVP-List)
 ______________________________________________________________________________
 * [Backend Routes](https://github.com/Shaphen/Badcord/wiki/Backend-Routes)
 ______________________________________________________________________________
