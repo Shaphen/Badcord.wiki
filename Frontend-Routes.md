@@ -12,30 +12,30 @@
   * `SessionForm`
 * `/servers`
   * `ServerIndex`
-* `/servers/:id`
+* `/servers/serverId`
   * `ServerComponent`
   * `ServerChannelComponent`
-    * `/servers/:id/channels`
+    * `/servers/serverId/channels`
       * `ServerChannelIndex`
-    * `/servers/:id/channels/:id`
+    * `/servers/serverId/channels/channelId`
       * `ServerChannelItem`
-        * `/servers/:id/channels/:id/messages`
+        * `/servers/serverId/channels/channelId/messages`
           * `ChannelChat`
 * `/private_messages`
   * `PrivateMessageIndex`
-* `/private_messages/:id`
+* `/private_messages/messageId`
   * `PrivateMessageShow`
 * `/private_messages/new`
   * `MessageForm`
-* `/private_messages/:id/edit`
+* `/private_messages/channelId/edit`
   * `MessageForm`
 * `/servers/new`
   * `ServerForm`
-* `/servers/:id/edit`
+* `/servers/serverId/edit`
   * `ServerForm`
-* `/servers/:id/channels/new`
+* `/servers/serverId/channels/new`
   * `ChannelForm`
-* `/servers/channels/messages/new`
+* `/servers/serverId/channels/channelId/messages/new`
   * `ChannelMessageForm`
-* `/servers/channels/messages/:id/edit`
+* `/servers/serverId/channels/channelId/messages/messageId/edit`
   * `ChannelMessageForm`
