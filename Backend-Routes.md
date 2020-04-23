@@ -26,23 +26,23 @@ ___
   * delete a server
 ___
 `channels`
-* `GET /api/servers/:id/channels`
+* `GET /api/servers/server_id/channels`
   * returns all channels connected to server
-* `GET /api/servers/:id/channels/:id`
+* `GET /api/servers/server_id/channels/:id`
   * returns a channel
-* `POST /api/servers/:id/channels`
+* `POST /api/servers/server_id/channels`
   * create a new channel
-* `PATCH /api/servers/:id/channels/:id`
+* `PATCH /api/servers/server_id/channels/:id`
   * update a channel's details
-* `DELETE /api/servers/:id/channels/:id`
+* `DELETE /api/servers/server_id/channels/:id`
   * delete a channel
 ___
 `messages`
-* `GET /api/servers/:id/channels/:id/messages`
+* `GET /api/servers/server_id/channels/channel_id/messages`
   * returns all messages connected to channel
-* `POST /api/servers/:id/channels/:id/messages/`
+* `POST /api/servers/server_id/channels/channel_id/messages/`
   * new message
-* `PATCH /api/servers/:id/channels/:id/messages/:id`
+* `PATCH /api/servers/server_id/channels/channel_id/messages/:id`
   * edit a message
-* `DELETE /api/servers/:id/channels/:id/messages/:id`
+* `DELETE /api/servers/server_id/channels/channel_id/messages/:id`
   * delete a message
