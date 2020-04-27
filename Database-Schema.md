@@ -28,6 +28,20 @@ __________________________________________________________________
 * index on `owner_id`
 __________________________________________________________________
 
+`server_members`
+| column name       | data type     | details                         |
+| ----------------- |:-------------:| --------------------------------|
+| `id`              | integer       | not null, primary key           |
+| `member_id`       | string        | not null, indexed               |
+| `server_id`       | integer       | not null, indexed,  foreign key |
+| `created at`      | datetime      | not null                        |
+| `updated at`      | datetime      | not null                        |
+
+* `member_id` references `users`
+* `server_id` references `servers`
+* index on `member_id` and `server_id`
+__________________________________________________________________
+
 `channels`
 | column name       | data type     | details                        |
 | ----------------- |:-------------:| -------------------------------|
