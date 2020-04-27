@@ -2,8 +2,8 @@
 * `GET /StaticPagesController#root`
 ### API Endpoints
 `users`
-* `GET /api/users`
-  * returns all users and their associated information
+* `GET /api/users/:id`
+  * returns a user profile and their associated information
 * `POST /api/users`
   * sign up
 ___
