@@ -25,14 +25,14 @@
         id: 1,
         name: "Extra Thicc Trashbags",
         owner_id: 2,
-        user_ids: [1, 3],
+        member_ids: [1, 3],
         channel_ids: [1, 2]
       },
       2: {
         id: 2,
         name: "Obama Sama Lama",
         owner_id: 2,
-        user_ids: [1, 2, 3],
+        member_ids: [1, 2, 3],
         channel_ids: [3]
       }
     },
