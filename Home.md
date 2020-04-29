@@ -1,6 +1,6 @@
 ![alt text](https://github.com/Shaphen/Dabcord/blob/master/app/assets/images/logos/git_versions/name_right.png "badcord")
 #### Welcome to the badcord wiki
-#### [live demo]() _<- this currently goes nowhere. You can still click it though if it tickles your fancy_
+#### [live demo](https://badcord.herokuapp.com/#/) 
 ## Design Documents
 * [Database Schema](https://github.com/Shaphen/Badcord/wiki/Database-Schema)
 ______________________________________________________________________________
