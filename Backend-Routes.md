@@ -14,9 +14,9 @@ ___
   * log out
 ___
 `servers`
-* `GET /api/users/user_id/servers`
+* `GET /api/users/:user_id/servers`
   * returns all servers owned by user (filtered by `data`, `params`)
-* `GET /api/servers/:id`
+* `GET /api/users/:user_id/servers/:id`
   * returns a server
 * `POST /api/users/:user_id/servers`
   * create a new server when logged in
