@@ -14,15 +14,15 @@ ___
   * log out
 ___
 `servers`
-* `GET /api/users/:user_id/servers`
+* `GET /api/servers`
   * returns all servers owned by user (filtered by `data`, `params`)
-* `GET /api/users/:user_id/servers/:id`
+* `GET /api/servers/:id`
   * returns a server
-* `POST /api/users/:user_id/servers`
-  * create a new server when logged in
+* `POST /api/servers`
+  * create a new server
 * `PATCH /api/servers/:id`
   * update a server's details
-* `DELETE /api/users/:user_id/servers/:id`
+* `DELETE /api/servers/:id`
   * delete a server
 ___
 `channels`
